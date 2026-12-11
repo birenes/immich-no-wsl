@@ -1,0 +1,14 @@
+# nunca publicar configuração real nem dados
+.env
+.env.*
+!.env.example
+library/
+postgres/
+upload/
+thumbs/
+encoded-video/
+profile/
+backups/
+*.sql
+*.sql.gz
+*.vhdx

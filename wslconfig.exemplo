@@ -1,0 +1,9 @@
+# Copie para C:\Users\SEU_USUARIO\.wslconfig e rode "wsl --shutdown" depois.
+# Vale pra todas as distros do WSL.
+
+[wsl2]
+# memória máxima do Linux. O Immich pede 6 GB no mínimo e recomenda 8 GB.
+memory=8GB
+
+# memória extra em disco, pra não travar quando sobem muitos vídeos de uma vez
+swap=8GB
